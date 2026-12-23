@@ -1,0 +1,1 @@
+{"kind":"email","identifier":"sample+one@example.invalid","control":"yes","evidence":[{"source":"breach-notice","text":"sample+one@EXAMPLE.invalid"},{"source":"mail","text":"sample@example.invalid"}]}

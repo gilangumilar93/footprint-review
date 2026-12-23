@@ -1,0 +1,4 @@
+interface:
+  display_name: "Footprint Review"
+  short_description: "Check phone or email exposure and plan safe removal"
+  default_prompt: "Use $footprint-review to review my phone number or email, mask the findings and ask before any change."

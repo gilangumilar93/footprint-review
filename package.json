@@ -1,0 +1,16 @@
+{
+  "name":"footprint-review",
+  "version":"1.0.0",
+  "description":"Offline triage of personal phone and email exposure",
+  "private":true,
+  "type":"module",
+  "engines":{"node":">=22.13"},
+  "exports":"./src/review.js",
+  "bin":{"footprint-review":"src/cli.js"},
+  "scripts":{
+    "review":"node --permission --allow-fs-read=./src src/cli.js",
+    "demo":"npm run --silent review < examples/phone.json",
+    "test":"node --test"
+  },
+  "files":["src","skills","AGENTS.md","SECURITY.md","docs","test","examples","Dockerfile",".dockerignore"]
+}
